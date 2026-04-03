@@ -1,0 +1,167 @@
+{
+  "users": [
+    {
+      "id": "dc00ad7c-a875-488c-a1c5-55f62e180642",
+      "full_name": "Persist User",
+      "email": "persist@example.com",
+      "password_hash": "$pbkdf2-sha256$29000$3DsHICTEOCckRGjtHcMYww$Lx.8g2HNzO3.Q2EYzqegQkqQnLOIwOAeV/KTglgRHfc",
+      "role": "researcher",
+      "avatar_url": null,
+      "dashboard_preference": "workspace",
+      "email_notifications": true,
+      "alert_digest": "daily",
+      "is_active": true,
+      "last_login_at": "2026-04-03T06:58:05.093855+00:00",
+      "created_at": "2026-04-03T06:57:34.292227+00:00"
+    },
+    {
+      "id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "full_name": "District Tester",
+      "email": "district.tester@example.com",
+      "password_hash": "$pbkdf2-sha256$29000$I0RorbVWao0RAqBU6n3vPQ$SKyyihqeg7rs3Dst9iFmPOm3XUTVsf3ZfEDh8iqsZ5c",
+      "role": "researcher",
+      "avatar_url": null,
+      "dashboard_preference": "workspace",
+      "email_notifications": true,
+      "alert_digest": "daily",
+      "is_active": true,
+      "last_login_at": "2026-04-03T10:36:30.051827+00:00",
+      "created_at": "2026-04-03T07:14:32.788972+00:00"
+    },
+    {
+      "id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "full_name": "Arivu C",
+      "email": "arivu004@gmail.com",
+      "password_hash": "$pbkdf2-sha256$29000$1RoDQAihNAbgHGNsrZUSIg$z.dO.cjoH7uZ8EKeKAfGyUUivCRNgTHvawAyJ9u9afI",
+      "role": "farmer",
+      "avatar_url": null,
+      "dashboard_preference": "workspace",
+      "email_notifications": true,
+      "alert_digest": "daily",
+      "is_active": true,
+      "last_login_at": "2026-04-03T17:23:54.869904+00:00",
+      "created_at": "2026-04-03T06:59:15.843150+00:00"
+    }
+  ],
+  "activities": [
+    {
+      "id": "0dc0824d-7ed1-47bc-b9d9-a88e57c63112",
+      "user_id": "dc00ad7c-a875-488c-a1c5-55f62e180642",
+      "action": "signup",
+      "description": "Created researcher account",
+      "created_at": "2026-04-03T06:57:34.309082+00:00"
+    },
+    {
+      "id": "5c717dd2-6156-44b3-9c9d-5a1965cff66b",
+      "user_id": "dc00ad7c-a875-488c-a1c5-55f62e180642",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T06:58:05.110397+00:00"
+    },
+    {
+      "id": "dadf239d-d1c6-45b0-afe3-d7eebc01270b",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "signup",
+      "description": "Created farmer account",
+      "created_at": "2026-04-03T06:59:15.863892+00:00"
+    },
+    {
+      "id": "1df8e84c-5fac-4fe9-b5e8-c20d78c15f21",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "signup",
+      "description": "Created researcher account",
+      "created_at": "2026-04-03T07:14:32.804269+00:00"
+    },
+    {
+      "id": "860f87b9-fcf8-4cd7-92d1-e378c8675367",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T07:14:42.619579+00:00"
+    },
+    {
+      "id": "813beed7-ac12-4dc9-83c5-f3219361cc37",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T07:19:09.718057+00:00"
+    },
+    {
+      "id": "9a5a9161-f68f-452d-9977-27b1a2c71ea8",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T07:20:51.179348+00:00"
+    },
+    {
+      "id": "00da0677-3d3e-4f64-8d68-2d32078f9ced",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T07:27:52.631785+00:00"
+    },
+    {
+      "id": "f26989b6-b33c-48cc-9df3-dd7e71dca458",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T07:50:12.982951+00:00"
+    },
+    {
+      "id": "cac12657-5f42-450b-9e97-346afccfae09",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "profile_update",
+      "description": "Updated profile details",
+      "created_at": "2026-04-03T08:09:58.920623+00:00"
+    },
+    {
+      "id": "fdfb7ee1-1cb5-4606-bf46-028745210688",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T08:12:43.322382+00:00"
+    },
+    {
+      "id": "2b88ab05-ed63-4a21-9fd7-ce099b5130ea",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T08:14:34.599538+00:00"
+    },
+    {
+      "id": "731e2cdc-290b-4d03-ac3a-37cb39f4664b",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T10:12:43.725476+00:00"
+    },
+    {
+      "id": "18045915-462f-4e9e-b698-56737ba4b79b",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T10:31:14.617014+00:00"
+    },
+    {
+      "id": "39a281f1-4349-4f97-bad3-1296490a8200",
+      "user_id": "6540075c-d816-47a5-8ba2-3b22c1cf4060",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T10:36:30.070270+00:00"
+    },
+    {
+      "id": "e529b8cb-d9fd-4be2-adac-37327c7afa20",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T15:26:16.694672+00:00"
+    },
+    {
+      "id": "b5e6f2a0-7544-4d15-b614-4b99119ece3c",
+      "user_id": "4d6b4fc5-b61f-47eb-9ee7-ad9f41af2844",
+      "action": "login",
+      "description": "Signed in to AquaVue",
+      "created_at": "2026-04-03T17:23:54.906490+00:00"
+    }
+  ]
+}

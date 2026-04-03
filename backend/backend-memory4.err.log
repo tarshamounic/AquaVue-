@@ -1,0 +1,17 @@
+INFO:     Started server process [22496]
+INFO:     Waiting for application startup.
+2026-04-03 12:27:51 | INFO | subterra.main — =======================================================
+2026-04-03 12:27:51 | INFO | subterra.main —   Starting SubTerra (development)
+2026-04-03 12:27:51 | INFO | subterra.main — =======================================================
+2026-04-03 12:27:51 | INFO | subterra.database —   Tables created (stations, dwlr_readings, rainfall) \u2705
+2026-04-03 12:27:51 | INFO | subterra.database —   Indexes created \u2705
+2026-04-03 12:27:51 | INFO | subterra.database —   Demo seed inserted: 3 stations, 180 readings, 90 rainfall rows \u2705
+2026-04-03 12:27:51 | INFO | subterra.main —   Database: schema ready \u2713
+2026-04-03 12:27:51 | INFO | subterra.main —   Database: connected \u2713
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8006 (Press CTRL+C to quit)
+2026-04-03 12:29:22 | INFO | subterra.service.analytics — Task1 [AQ-KAR-003]: 59 readings loaded
+2026-04-03 12:29:22 | INFO | subterra.task1 — Task1 [AQ-KAR-003] level=5.61m rate=-0.580m/day trend=falling
+2026-04-03 12:29:22 | INFO | subterra.service.recharge — Task2 [AQ-KAR-003]: 60 readings, 30 rainfall rows
+2026-04-03 12:29:22 | INFO | subterra.task2 — Detected 20 recharge events.
+2026-04-03 12:29:22 | INFO | subterra.task2 — Task2 [AQ-KAR-003] rate=0.0235m/day net=0.48m zone=moderate_recharge

@@ -1,0 +1,90 @@
+INFO:     127.0.0.1:52973 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64987 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63317 - "OPTIONS /api/auth/signup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63317 - "POST /api/auth/signup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63317 - "OPTIONS /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "OPTIONS /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63317 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57167 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52428 - "OPTIONS /api/task1/AQ-KAR-003?hours=720 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62435 - "OPTIONS /api/task2/AQ-KAR-003?days=365 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52428 - "GET /api/task1/AQ-KAR-003?hours=720 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62435 - "GET /api/task2/AQ-KAR-003?days=365 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54673 - "GET /api/task2/AQ-KAR-003?days=365 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54673 - "GET /api/task2/AQ-KAR-003?days=365 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61587 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62683 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59278 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64465 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61587 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61587 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64465 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59278 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59278 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64465 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59278 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62683 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64465 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61587 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62683 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64465 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "OPTIONS /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "OPTIONS /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "OPTIONS /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "OPTIONS /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "OPTIONS /api/district-depth/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63698 - "OPTIONS /api/district-depth/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63698 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51216 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52136 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52136 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50637 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63698 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51216 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49678 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53050 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63698 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52136 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49678 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52136 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50637 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63698 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60868 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60599 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62075 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60418 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58706 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60599 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60868 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58706 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60418 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62075 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58947 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64436 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55400 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61679 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50095 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55400 - "GET /api/district-depth/overview HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64436 - "GET /api/district-depth/summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50095 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64066 - "GET /api/stations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61679 - "GET /api/auth/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64793 - "GET /api/health HTTP/1.1" 200 OK

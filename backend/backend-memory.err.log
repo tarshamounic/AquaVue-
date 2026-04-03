@@ -1,0 +1,13 @@
+INFO:     Started server process [29864]
+INFO:     Waiting for application startup.
+2026-04-02 21:24:16 | INFO | subterra.main — =======================================================
+2026-04-02 21:24:16 | INFO | subterra.main —   Starting SubTerra (development)
+2026-04-02 21:24:16 | INFO | subterra.main — =======================================================
+2026-04-02 21:24:16 | ERROR | subterra.main —   Database: init failed — (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 21:24:16 | ERROR | subterra.main —   Check DATABASE_URL and that the db container is healthy
+2026-04-02 21:24:16 | WARNING | subterra.database —   DB health check failed: (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 21:24:16 | ERROR | subterra.main —   Database: UNREACHABLE — routes will fail until DB is up
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8003 (Press CTRL+C to quit)

@@ -1,0 +1,12 @@
+INFO:     Started server process [29524]
+INFO:     Waiting for application startup.
+2026-04-02 21:23:20 | INFO | subterra.main — =======================================================
+2026-04-02 21:23:20 | INFO | subterra.main —   Starting SubTerra (development)
+2026-04-02 21:23:20 | INFO | subterra.main — =======================================================
+2026-04-02 21:23:22 | ERROR | subterra.main —   Database: init failed — (sqlite3.OperationalError) disk I/O error
+[SQL: PRAGMA main.table_info("stations")]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 21:23:22 | ERROR | subterra.main —   Check DATABASE_URL and that the db container is healthy
+2026-04-02 21:23:22 | INFO | subterra.main —   Database: connected \u2713
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8002 (Press CTRL+C to quit)

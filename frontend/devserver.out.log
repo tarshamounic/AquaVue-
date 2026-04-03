@@ -1,0 +1,302 @@
+
+> subterra-frontend@1.0.0 start
+> react-scripts start
+
+Starting the development server...
+
+Compiled successfully!
+
+You can now view subterra-frontend in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://192.168.137.141:3000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Failed to compile.
+
+[eslint] 
+src\App.js
+Syntax error: Identifier 'roleMeta' has already been declared. (466:8) (466:8)
+[1m[31mERROR[39m[22m in [1m./src/App.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: D:\AquaVue_App\AquaVue-PROJECT\frontend\src\App.js: Identifier 'roleMeta' has already been declared. (466:8)
+
+[0m [90m 464 |[39m   [36mconst[39m isDemoMode [33m=[39m healthMeta[33m?[39m[33m.[39mdata_mode [33m===[39m [32m'demo_fallback'[39m[33m;[39m
+ [90m 465 |[39m   [36mconst[39m isEmptyMode [33m=[39m healthMeta[33m?[39m[33m.[39mdata_mode [33m===[39m [32m'empty'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 466 |[39m   [36mconst[39m roleMeta [33m=[39m [33mROLE_CONFIG[39m[session[33m?[39m[33m.[39muser[33m?[39m[33m.[39mrole [33m||[39m selectedRole][33m;[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 467 |[39m   [36mconst[39m displayName [33m=[39m session[33m?[39m[33m.[39muser[33m?[39m[33m.[39mfull_name [33m||[39m [32m'Operator'[39m[33m;[39m
+ [90m 468 |[39m
+ [90m 469 |[39m   [36mconst[39m handleLoginChange [33m=[39m (e) [33m=>[39m {[0m
+    at constructor (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:365:19)
+    at FlowParserMixin.raise (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:6599:19)
+    at FlowScopeHandler.checkRedeclarationInScope (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:1619:19)
+    at FlowScopeHandler.declareName (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:1585:12)
+    at FlowScopeHandler.declareName (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:1686:11)
+    at FlowParserMixin.declareNameFromIdentifier (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:7567:16)
+    at FlowParserMixin.checkIdentifier (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:7563:12)
+    at FlowParserMixin.checkLVal (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:7500:12)
+    at FlowParserMixin.parseVarId (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13412:10)
+    at FlowParserMixin.parseVarId (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:3474:11)
+    at FlowParserMixin.parseVar (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13383:12)
+    at FlowParserMixin.parseVarStatement (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13230:10)
+    at FlowParserMixin.parseStatementContent (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12851:23)
+    at FlowParserMixin.parseStatementLike (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13309:10)
+    at FlowParserMixin.parseBlock (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12100:24)
+    at FlowParserMixin.parseFunctionBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:2895:11)
+    at FlowParserMixin.parseFunctionBodyAndFinish (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12086:10)
+    at FlowParserMixin.parseFunctionBodyAndFinish (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:2903:18)
+    at D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13445:12
+    at FlowParserMixin.withSmartMixTopicForbiddingContext (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12403:14)
+    at FlowParserMixin.parseFunction (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13444:10)
+    at FlowParserMixin.parseExportDefaultExpression (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13907:19)
+    at FlowParserMixin.parseExportDefaultExpression (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:2966:18)
+    at FlowParserMixin.parseExport (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13828:25)
+    at FlowParserMixin.parseStatementContent (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12878:27)
+    at FlowParserMixin.parseStatementLike (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:2918:24)
+    at FlowParserMixin.parseModuleItem (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12744:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13316:36)
+    at FlowParserMixin.parseBlockBody (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:13309:10)
+    at FlowParserMixin.parseProgram (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12622:10)
+    at FlowParserMixin.parseTopLevel (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:12612:25)
+    at FlowParserMixin.parseTopLevel (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:3685:28)
+    at FlowParserMixin.parse (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:14488:25)
+    at parse (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\@babel\parser\lib\index.js:14522:38)
+    at parser (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\lib\parser\index.js:41:34)
+    at parser.next (<anonymous>)
+    at normalizeFile (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\lib\transformation\normalize-file.js:64:37)
+    at normalizeFile.next (<anonymous>)
+    at run (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\lib\transformation\index.js:22:50)
+    at run.next (<anonymous>)
+    at transform (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\lib\transform.js:22:33)
+    at transform.next (<anonymous>)
+    at step (D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\gensync\index.js:261:32)
+    at D:\AquaVue_App\AquaVue-PROJECT\frontend\node_modules\@babel\core\node_modules\gensync\index.js:273:13
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\App.js
+  Line 466:8:  Parsing [1m[31merror[39m[22m[1m: Identifier 'roleMeta' has already been declared. (466:8)
+
+[39m[22m
+
+webpack compiled with [1m[31m2 errors[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m

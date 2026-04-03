@@ -1,0 +1,12 @@
+INFO:     Started server process [11468]
+INFO:     Waiting for application startup.
+2026-04-03 13:02:17 | INFO | subterra.main — =======================================================
+2026-04-03 13:02:17 | INFO | subterra.main —   Starting SubTerra (development)
+2026-04-03 13:02:17 | INFO | subterra.main — =======================================================
+2026-04-03 13:02:17 | INFO | subterra.database —   Tables created (stations, dwlr_readings, rainfall) \u2705
+2026-04-03 13:02:17 | INFO | subterra.database —   Indexes created \u2705
+2026-04-03 13:02:19 | INFO | subterra.database —   Demo seed inserted: 168 stations, 10080 readings, 5040 rainfall rows \u2705
+2026-04-03 13:02:19 | INFO | subterra.main —   Database: schema ready \u2713
+2026-04-03 13:02:19 | INFO | subterra.main —   Database: connected \u2713
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8006 (Press CTRL+C to quit)

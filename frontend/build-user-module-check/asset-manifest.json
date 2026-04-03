@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8da555ac.css",
+    "main.js": "/static/js/main.f9c57fd7.js",
+    "static/media/India_outline.svg": "/static/media/India_outline.a098e61518588226093025c368938c51.svg",
+    "index.html": "/index.html",
+    "main.8da555ac.css.map": "/static/css/main.8da555ac.css.map",
+    "main.f9c57fd7.js.map": "/static/js/main.f9c57fd7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8da555ac.css",
+    "static/js/main.f9c57fd7.js"
+  ]
+}
